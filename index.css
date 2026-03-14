@@ -1,0 +1,51 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+   
+}
+
+#container{
+    position: relative;
+    background-color: rgb(48, 46, 46);
+    height: 110vh;
+    color: limegreen;
+    font-size: medium;
+    text-align: center;
+    overflow: hidden;
+    padding: 10px;
+    width: 100%;
+}
+
+#container p{
+    line-height: 1.2rem;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+    width: 100%;
+    padding: 0px 20px;
+
+}
+
+#joke-container{
+    height: 100px;
+}
+
+#loadingjokebtn{
+    background-color:transparent;
+    border: 1px solid limegreen;
+    cursor: pointer;
+    font-size: 1.6rem;
+    padding: 10px;
+    color: limegreen;
+    margin-bottom: 20px;
+    
+}
+
+#chuckimage{
+display: flex;
+flex-direction: column;
+align-items: center;
+width: 100%;
+}
